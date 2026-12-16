@@ -1,6 +1,7 @@
 # SCREAM-HERO
 A game about screaming
 
+This entire game was hand-coded from scratch in HTML5, CSS, and JavaScript inside a single `index.html` file. It is **not** an exported build from a game engine or bundler.
 
 CREDITS:
 
@@ -17,3 +18,4 @@ CREDITS:
 6. Usual Rigmarole - CALIMA
 
 THE GEM ART IS MADE BY MY BROTHER
+
